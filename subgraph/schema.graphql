@@ -1,0 +1,24 @@
+type Collector @entity {
+  id: ID!
+  address: Bytes!
+  totalPlasticKg: BigInt!
+  totalTokens: BigInt!
+  collections: [Collection!]! @derivedFrom(field: "collector")
+}
+
+type Collection @entity {
+  id: ID!
+  collector: Collector!
+  amountKg: BigInt!
+  tokensMinted: BigInt!
+  timestamp: BigInt!
+  txHash: Bytes!
+}
+
+type Redemption @entity {
+  id: ID!
+  user: Bytes!
+  amount: BigInt!
+  timestamp: BigInt!
+  txHash: Bytes!
+}
