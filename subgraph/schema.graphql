@@ -1,0 +1,19 @@
+type Project @entity {
+  id: ID!
+  name: String!
+  location: String!
+  totalCredits: BigInt!
+  issuedCredits: BigInt!
+  isActive: Boolean!
+  createdAt: BigInt!
+}
+
+type CreditTransaction @entity {
+  id: ID!
+  project: Project!
+  type: String!
+  amount: BigInt!
+  account: Bytes!
+  timestamp: BigInt!
+  blockNumber: BigInt!
+}
