@@ -1,0 +1,19 @@
+{
+  "name": "celogrid",
+  "version": "1.0.0",
+  "description": "P2P Solar Energy Trading on Celo",
+  "main": "scripts/deploy.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "node scripts/deploy.js",
+    "test": "npx hardhat test"
+  },
+  "dependencies": {
+    "@celo/contractkit": "^4.0.0",
+    "@openzeppelin/contracts": "^4.8.0",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "hardhat": "^2.12.0"
+  }
+}
