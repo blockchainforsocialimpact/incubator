@@ -1,0 +1,15 @@
+type Citizen @entity {
+  id: ID!
+  address: Bytes!
+  idHash: Bytes!
+  servicePoints: BigInt!
+  services: [Service!]! @derivedFrom(field: "citizen")
+}
+
+type Service @entity {
+  id: ID!
+  citizen: Citizen!
+  provider: Bytes!
+  points: BigInt!
+  timestamp: BigInt!
+}
